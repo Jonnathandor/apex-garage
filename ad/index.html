@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Apex Garage · GT-01 paint preview</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="../assets/car.js" defer></script>
+  <script src="../catalog.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="creative" aria-labelledby="ad-model">
+    <header class="brand">
+      <svg viewBox="0 0 32 18" width="27" height="16" aria-hidden="true" focusable="false">
+        <path fill="currentColor" d="M0 18 12 0h6L6 18zm9 0L21 0h5L14 18zm9 0 9-13 5 13h-6l-1-4-3 4z"/>
+      </svg>
+      <span>Apex Garage</span>
+    </header>
+    <h1 id="ad-model">GT-01</h1>
+    <div class="stage">
+      <apex-car id="ad-car" aria-hidden="true"></apex-car>
+    </div>
+    <form id="paint-picker">
+      <fieldset>
+        <legend>Preview paint</legend>
+        <label class="swatch silver">
+          <input type="radio" name="paint" value="silver" checked aria-label="Silver">
+          <span aria-hidden="true"></span>
+        </label>
+        <label class="swatch blue">
+          <input type="radio" name="paint" value="blue" aria-label="Blue">
+          <span aria-hidden="true"></span>
+        </label>
+        <label class="swatch red">
+          <input type="radio" name="paint" value="red" aria-label="Red">
+          <span aria-hidden="true"></span>
+        </label>
+      </fieldset>
+      <output id="paint-name" aria-live="off">Silver</output>
+    </form>
+    <a class="cta" id="build-link" href="../index.html?paint=silver" target="_top">
+      Build your GT-01 <span aria-hidden="true">↗</span>
+    </a>
+  </main>
+</body>
+</html>

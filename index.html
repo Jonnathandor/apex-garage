@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#161915">
+  <title>GT–01 Configurator · Apex Garage</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="assets/car.js" defer></script>
+  <script src="catalog.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#controls">Skip to configuration</a>
+  <header class="mast">
+    <div class="shell mast-inner">
+      <div class="brand"><img src="assets/mark.svg" alt="">APEX <span>GARAGE</span></div>
+      <nav aria-label="Project"><a aria-current="page" href="index.html">Build studio</a><a href="ad/index.html">Display ad <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <div><p class="eyebrow"><i></i> VEHICLE CONFIGURATOR</p><h1>Build studio<span>.</span></h1></div>
+      <div class="model-label">MODEL SERIES<br><strong>APX / GT–01</strong></div>
+    </div>
+    <div class="workbench">
+      <section class="viewer" aria-labelledby="vehicle-title">
+        <div class="viewer-top"><div><p class="mono">APEX PERFORMANCE</p><h2 id="vehicle-title">GT–01</h2><p class="vehicle-type">Grand touring coupe</p></div>
+          <span class="plate">SIDE PROFILE</span>
+        </div>
+        <div class="scene"><apex-car id="car" role="img" aria-label="GT-01 in Alloy Silver with Split Sport wheels"></apex-car></div>
+        <div class="viewer-bottom">
+          <span class="view-id"><b aria-hidden="true">⊕</b> SIDE ELEVATION</span>
+          <button id="compare" type="button" aria-pressed="false"><span aria-hidden="true">⇄</span> <span id="compare-label">Show original</span></button>
+        </div>
+      </section>
+      <section class="controls" id="controls" aria-labelledby="config-title">
+        <p class="eyebrow">EXTERIOR</p><h2 id="config-title">Configuration</h2>
+        <fieldset class="paint"><legend>Body paint</legend><output id="paint-name">Alloy Silver</output>
+          <div class="swatches">
+            <label><input type="radio" name="paint" value="silver" checked aria-label="Alloy Silver"><span style="--swatch:#aeb7bb"></span></label>
+            <label><input type="radio" name="paint" value="blue" aria-label="Circuit Blue"><span style="--swatch:#397cc2"></span></label>
+            <label><input type="radio" name="paint" value="red" aria-label="Signal Red"><span style="--swatch:#cc4c41"></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="wheels"><legend>Wheel design</legend>
+          <label><input type="radio" name="wheels" value="sport" checked><span class="rim sport" aria-hidden="true"></span><span>Split Sport</span><i></i></label>
+          <label><input type="radio" name="wheels" value="mesh"><span class="rim mesh" aria-hidden="true"></span><span>Rally Mesh</span><i></i></label>
+        </fieldset>
+        <button class="primary" id="sheet" type="button">View build sheet <span aria-hidden="true">↗</span></button>
+      </section>
+    </div>
+    <section class="summary" aria-label="Current build details">
+      <div><p>MODEL</p><strong>GT–01</strong></div>
+      <div><p>BODY STYLE</p><strong>2-door coupe</strong></div>
+      <div><p>PAINT FINISH</p><strong id="summary-paint">Alloy Silver</strong></div>
+      <div><p>WHEEL PACKAGE</p><strong id="summary-wheels">Split Sport</strong></div>
+    </section>
+    <footer><span>APEX GARAGE</span><span>GT–01 Concept Series</span></footer>
+  </main>
+  <dialog id="build-dialog" aria-labelledby="build-title">
+    <form method="dialog"><button aria-label="Close build sheet" autofocus>×</button></form>
+    <p class="eyebrow"><i></i> APEX GARAGE</p><h2 id="build-title">Your build sheet</h2>
+    <dl><dt>Model</dt><dd>GT–01</dd><dt>Body paint</dt><dd id="sheet-paint"></dd><dt>Wheels</dt><dd id="sheet-wheels"></dd></dl>
+    <label for="share-url">Link to this build</label><input id="share-url" type="text" readonly>
+    <button class="primary" id="copy" type="button">Copy build link</button><p role="status" id="copy-status"></p>
+  </dialog>
+  <noscript>Enable JavaScript to customize the GT–01.</noscript>
+</body>
+</html>
